@@ -1,4 +1,11 @@
+
+
 .env
+.env.save
+*.pem
+node_modules
+app.log
+*.swp
 .DS_Store
 .vscode
 
