@@ -1,5 +1,3 @@
-
-
 .env
 .env.save
 *.pem
@@ -8,12 +6,3 @@ app.log
 *.swp
 .DS_Store
 .vscode
-
-# Dependencies
-node_modules
-package-lock.json
-*.pem
-.env
-.env
-*.pem
-node_modules
